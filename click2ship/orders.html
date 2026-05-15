@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders | Click2Ship</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="pin-header">
+      <div class="container pin-header-inner">
+        <div class="pin-header-left">
+          <button
+            class="pin-icon-btn pin-burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="pin-main-nav"
+            data-nav-toggle
+          >
+            ☰
+          </button>
+          <a class="pin-logo" href="index.html">Click2Ship</a>
+          <a class="pin-link" href="products.html">Explore</a>
+        </div>
+        <div class="pin-header-center">
+          <label class="pin-search-wrap" for="main-search-orders">
+            <span class="pin-search-icon" aria-hidden="true">⌕</span>
+            <input id="main-search-orders" type="search" class="pin-search-input" placeholder="Search products..." />
+          </label>
+        </div>
+        <div class="pin-header-right">
+          <nav class="pin-nav-right" id="pin-main-nav" aria-label="Main">
+            <a class="pin-link" href="index.html#about-store">About</a>
+            <div class="pin-dropdown">
+              <span class="pin-dropdown-trigger pin-link" tabindex="0">Categories</span>
+              <ul class="pin-dropdown-menu">
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="shoes.html">Shoes</a></li>
+              </ul>
+            </div>
+            <a class="pin-link" href="cart.html">Cart</a>
+            <a class="pin-link" href="orders.html">Orders</a>
+            <button class="pin-icon-btn" type="button" aria-label="Toggle dark mode" aria-pressed="false" data-theme-toggle>
+              🌙
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <h1>Your orders</h1>
+      <p class="muted shop-page-lead">Recent activity (demo).</p>
+      <div class="section card">
+        <p><strong>Order #C2S-1201</strong> — Cotton Lustre Blend Casual Shirt · <span class="muted">Shipped</span></p>
+      </div>
+      <div class="section card">
+        <p><strong>Order #C2S-1198</strong> — Summer Midi Dress · <span class="muted">Delivered</span></p>
+      </div>
+    </main>
+
+    <footer class="footer-site">
+      <div class="container footer-wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo">Click2Ship</div>
+            <p class="footer-desc">Straightforward shopping for men&apos;s and women&apos;s fashion.</p>
+          </div>
+          <div>
+            <h4 class="footer-heading">Quick links</h4>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="orders.html">Orders</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Shop</h4>
+            <ul class="footer-list">
+              <li><a href="men.html">Men</a></li>
+              <li><a href="women.html">Women</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-list">
+              <li><a href="mailto:support@click2ship.com">support@click2ship.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-social-row">
+          <span class="footer-social-label">Follow us</span>
+          <div class="footer-social">
+            <a href="#" class="footer-social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="footer-social-icon" aria-label="Instagram">in</a>
+          </div>
+        </div>
+        <div class="footer-bottom-bar">
+          <p>© 2026 Click2Ship. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js" defer></script>
+  </body>
+</html>

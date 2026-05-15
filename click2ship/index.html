@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Click2Ship</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="pin-header">
+      <div class="container pin-header-inner">
+        <div class="pin-header-left">
+          <button
+            class="pin-icon-btn pin-burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="pin-main-nav"
+            data-nav-toggle
+          >
+            ☰
+          </button>
+          <a class="pin-logo" href="index.html">Click2Ship</a>
+          <a class="pin-link" href="products.html">Explore</a>
+          <a class="pin-link" href="#signin">Sign In</a>
+        </div>
+        <div class="pin-header-center">
+          <label class="pin-search-wrap" for="main-search-index">
+            <span class="pin-search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="main-search-index"
+              type="search"
+              class="pin-search-input"
+              placeholder="Search products..."
+            />
+          </label>
+        </div>
+        <div class="pin-header-right">
+          <nav class="pin-nav-right" id="pin-main-nav" aria-label="Main">
+            <a class="pin-link" href="index.html">Home</a>
+            <a class="pin-link" href="products.html">Products</a>
+            <a class="pin-link" href="index.html#about-store">About</a>
+            <a class="pin-link" href="index.html#contact">Contact</a>
+            <div class="pin-dropdown">
+              <span class="pin-dropdown-trigger pin-link" tabindex="0">Categories</span>
+              <ul class="pin-dropdown-menu">
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="shoes.html">Shoes</a></li>
+              </ul>
+            </div>
+            <a class="pin-link" href="cart.html">Cart</a>
+            <a class="pin-link" href="orders.html">Orders</a>
+            <button class="pin-icon-btn" type="button" aria-label="Toggle dark mode" aria-pressed="false" data-theme-toggle>
+              🌙
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <p class="hero-kicker">india's latest shop site</p>
+        <h1>click,ship,repeat - Click2Ship</h1>
+        <p class="hero-tagline">
+          Shop trending essentials with smooth checkout, secure payments, and delivery you can count on.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="products.html">Shop Now</a>
+          <a class="btn btn-dark" href="index.html#featured-products">Featured Picks</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Featured collections</h2>
+          <p class="section-lead muted">Explore best-selling styles curated for quick browsing.</p>
+        </div>
+        <div class="featured-collection">
+          <a
+            class="featured-banner"
+            href="men.html"
+            style="background-image: url('images/men/black-blazer.jpg')"
+          >
+            <span class="featured-banner__label">Explore Men&apos;s Collection</span>
+          </a>
+          <a
+            class="featured-banner"
+            href="women.html"
+            style="background-image: url('images/women/nermosa-women-embroidery-solid-anarkali-kurta-and-pant-set-with-dupatta.jpg')"
+          >
+            <span class="featured-banner__label">Explore Women&apos;s Collection</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="featured-products">
+        <div class="section-head">
+          <h2>Featured products</h2>
+          <p class="section-lead muted">Popular picks with clean pricing and quick checkout.</p>
+        </div>
+        <div class="store-grid store-grid--home">
+          <article class="product-card">
+            <a class="product-card-img-wrap" href="products.html">
+              <img src="images/men/jeans.jpg" alt="Denim Jeans" loading="lazy" />
+            </a>
+            <h3 class="product-card-title">Denim Jeans</h3>
+            <p class="price">₹899</p>
+            <a class="btn btn-primary product-card-btn" href="products.html">Buy Now</a>
+          </article>
+
+          <article class="product-card">
+            <a class="product-card-img-wrap" href="products.html">
+              <img
+                src="images/men/button-down-shirt.jpg"
+                alt="Button Down Shirt"
+                loading="lazy"
+              />
+            </a>
+            <h3 class="product-card-title">Button Down Shirt</h3>
+            <p class="price">₹799</p>
+            <a class="btn btn-primary product-card-btn" href="products.html">Buy Now</a>
+          </article>
+
+          <article class="product-card">
+            <a class="product-card-img-wrap" href="shoes.html">
+              <img
+                src="images/shoes/athco-mens-akron-memory-foam-comfort-shoes.jpg"
+                alt="Memory Foam Comfort Shoes"
+                loading="lazy"
+              />
+            </a>
+            <h3 class="product-card-title">Comfort Shoes</h3>
+            <p class="price">₹1,199</p>
+            <a class="btn btn-primary product-card-btn" href="shoes.html">Buy Now</a>
+          </article>
+
+          <article class="product-card">
+            <a class="product-card-img-wrap" href="products.html">
+              <img
+                src="images/women/klosia-women-embroidery-straight-kurta-and-pant-set-with-dupataa.jpg"
+                alt="Straight Kurta Set"
+                loading="lazy"
+              />
+            </a>
+            <h3 class="product-card-title">Straight Kurta Set</h3>
+            <p class="price">₹1,249</p>
+            <a class="btn btn-primary product-card-btn" href="products.html">Buy Now</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="offers">
+        <div class="section-head">
+          <h2>Why choose us</h2>
+          <p class="section-lead muted">A simple, reliable experience from click to delivery.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3>Fast Shipping</h3>
+            <p class="muted">Quick dispatch with timely delivery updates.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">💸</div>
+            <h3>Affordable Prices</h3>
+            <p class="muted">Student-friendly pricing across categories.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">🔒</div>
+            <h3>Secure Payments</h3>
+            <p class="muted">Trusted checkout with privacy-first handling.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">↩️</div>
+            <h3>Easy Returns</h3>
+            <p class="muted">Hassle-free return flow for peace of mind.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="categories">
+        <div class="section-head">
+          <h2>Shop by category</h2>
+          <p class="section-lead muted">Clean categories to find what you need faster.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="products.html" style="background-image: url('images/men/black-blazer.jpg')">
+            <span class="category-card__label">Electronics</span>
+          </a>
+          <a
+            class="category-card"
+            href="women.html"
+            style="background-image: url('images/women/nermosa-women-embroidery-solid-anarkali-kurta-and-pant-set-with-dupatta.jpg')"
+          >
+            <span class="category-card__label">Fashion</span>
+          </a>
+          <a class="category-card" href="shoes.html" style="background-image: url('images/shoes/1.jpg')">
+            <span class="category-card__label">Accessories</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="testimonials">
+        <div class="section-head">
+          <h2>What customers say</h2>
+          <p class="section-lead muted">Real feedback from recent orders.</p>
+        </div>
+        <div class="grid grid-3">
+          <figure class="card testimonial-card">
+            <blockquote class="testimonial-quote">
+              “Delivery was faster than expected. Simple checkout and neat packaging.”
+            </blockquote>
+            <figcaption class="testimonial-meta">
+              <span class="testimonial-name">Aarav</span>
+              <span class="muted">Verified buyer</span>
+            </figcaption>
+          </figure>
+          <figure class="card testimonial-card">
+            <blockquote class="testimonial-quote">
+              “Good pricing and the product matched the photos. Smooth experience overall.”
+            </blockquote>
+            <figcaption class="testimonial-meta">
+              <span class="testimonial-name">Meera</span>
+              <span class="muted">Verified buyer</span>
+            </figcaption>
+          </figure>
+          <figure class="card testimonial-card">
+            <blockquote class="testimonial-quote">
+              “Easy returns and responsive support. This is perfect for quick shopping.”
+            </blockquote>
+            <figcaption class="testimonial-meta">
+              <span class="testimonial-name">Kunal</span>
+              <span class="muted">Verified buyer</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section stats" id="stats">
+        <div class="stats-grid">
+          <div class="stat card">
+            <div class="stat-value">10,000+</div>
+            <div class="stat-label muted">Orders</div>
+          </div>
+          <div class="stat card">
+            <div class="stat-value">5,000+</div>
+            <div class="stat-label muted">Customers</div>
+          </div>
+          <div class="stat card">
+            <div class="stat-value">4.8</div>
+            <div class="stat-label muted">Rating</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tracking">
+        <div class="section-head">
+          <h2>Track your shipment</h2>
+          <p class="section-lead muted">Demo UI with dummy data (try C2S123 or C2S777).</p>
+        </div>
+        <div class="card tracking-card">
+          <form class="tracking-form" id="tracking-form" action="#" method="post">
+            <label class="sr-only" for="tracking-id">Tracking ID</label>
+            <input
+              id="tracking-id"
+              class="input"
+              type="text"
+              inputmode="text"
+              placeholder="Enter Tracking ID (e.g., C2S123)"
+              autocomplete="off"
+            />
+            <button class="btn btn-primary" type="submit">Track</button>
+          </form>
+          <div class="tracking-result" id="tracking-result"></div>
+        </div>
+      </section>
+
+      <section class="section newsletter" id="newsletter">
+        <div class="card newsletter-card">
+          <div class="section-head section-head--center">
+            <h2>Newsletter</h2>
+            <p class="section-lead muted">Get new arrivals and offers in your inbox.</p>
+          </div>
+          <form class="newsletter-form" action="#" method="post">
+            <label class="sr-only" for="newsletter-email">Email</label>
+            <input
+              id="newsletter-email"
+              class="input"
+              type="email"
+              name="email"
+              placeholder="Enter your email"
+              autocomplete="email"
+              required
+            />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+          <p class="newsletter-fine muted">No spam. Unsubscribe anytime.</p>
+        </div>
+      </section>
+
+      <section class="section" id="about-store">
+        <h2>About Click2Ship</h2>
+        <div class="card">
+          <p class="muted">
+            We&apos;re a focused fashion storefront: browse men&apos;s and women&apos;s collections, open any product for
+            details, and manage your cart and orders without extra steps.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <section id="signin" class="signin-modal" aria-label="Sign in">
+      <div class="signin-backdrop"></div>
+      <div class="signin-dialog" role="dialog" aria-modal="true">
+        <div class="signin-header">
+          <h2>Sign In</h2>
+          <a class="signin-close" href="#" aria-label="Close sign in">✕</a>
+        </div>
+        <p class="muted">Access your cart and orders faster.</p>
+        <form class="signin-form" action="#" method="post">
+          <label class="sr-only" for="signin-email">Email</label>
+          <input
+            id="signin-email"
+            class="input"
+            type="email"
+            name="email"
+            placeholder="Email"
+            autocomplete="email"
+            required
+          />
+          <label class="sr-only" for="signin-password">Password</label>
+          <input
+            id="signin-password"
+            class="input"
+            type="password"
+            name="password"
+            placeholder="Password"
+            autocomplete="current-password"
+            required
+          />
+          <button class="btn btn-primary" type="submit">Login</button>
+        </form>
+        <div class="signin-footer muted">
+          <span>New here?</span>
+          <a href="products.html">Continue shopping</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-site">
+      <div class="container footer-wrap" id="contact">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo">Click2Ship</div>
+            <p class="footer-desc">Straightforward shopping for men&apos;s and women&apos;s fashion.</p>
+          </div>
+          <div>
+            <h4 class="footer-heading">Quick links</h4>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="index.html#categories">Categories</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="orders.html">Orders</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Shop</h4>
+            <ul class="footer-list">
+              <li><a href="men.html">Men</a></li>
+              <li><a href="women.html">Women</a></li>
+              <li><a href="shoes.html">Shoes</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-list">
+              <li><a href="mailto:support@click2ship.com">support@click2ship.com</a></li>
+              <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-social-row">
+          <span class="footer-social-label">Follow us</span>
+          <div class="footer-social">
+            <a href="#" class="footer-social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="footer-social-icon" aria-label="Instagram">in</a>
+            <a href="#" class="footer-social-icon" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-bottom-bar">
+          <p>© 2026 Click2Ship. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    
+    <script src="app.js" defer></script>
+  </body>
+</html>

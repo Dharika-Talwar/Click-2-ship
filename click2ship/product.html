@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product | Click2Ship</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="pin-header">
+      <div class="container pin-header-inner">
+        <div class="pin-header-left">
+          <button
+            class="pin-icon-btn pin-burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="pin-main-nav"
+            data-nav-toggle
+          >
+            ☰
+          </button>
+          <a class="pin-logo" href="index.html">Click2Ship</a>
+          <a class="pin-link" href="products.html">Explore</a>
+        </div>
+        <div class="pin-header-center">
+          <label class="pin-search-wrap" for="main-search-product">
+            <span class="pin-search-icon" aria-hidden="true">⌕</span>
+            <input
+              id="main-search-product"
+              type="search"
+              class="pin-search-input"
+              placeholder="Search products..."
+            />
+          </label>
+        </div>
+        <div class="pin-header-right">
+          <nav class="pin-nav-right" id="pin-main-nav" aria-label="Main">
+            <a class="pin-link" href="index.html#about-store">About</a>
+            <div class="pin-dropdown">
+              <span class="pin-dropdown-trigger pin-link" tabindex="0">Categories</span>
+              <ul class="pin-dropdown-menu">
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="shoes.html">Shoes</a></li>
+              </ul>
+            </div>
+            <a class="pin-link" href="cart.html">Cart</a>
+            <a class="pin-link" href="orders.html">Orders</a>
+            <button class="pin-icon-btn" type="button" aria-label="Toggle dark mode" aria-pressed="false" data-theme-toggle>
+              🌙
+            </button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="container product-page">
+      
+      <span id="cotton-shirt" class="product-frag" aria-hidden="true"></span>
+      <span id="striped-shirt" class="product-frag" aria-hidden="true"></span>
+      <span id="checkered-shirt" class="product-frag" aria-hidden="true"></span>
+      <span id="button-down-shirt" class="product-frag" aria-hidden="true"></span>
+      <span id="formal-blazer-black" class="product-frag" aria-hidden="true"></span>
+      <span id="slim-fit-blazer" class="product-frag" aria-hidden="true"></span>
+      <span id="jaquard-blazer" class="product-frag" aria-hidden="true"></span>
+      <span id="black-blazer" class="product-frag" aria-hidden="true"></span>
+      <span id="waist-length-jacket" class="product-frag" aria-hidden="true"></span>
+      <span id="boston-t-shirt" class="product-frag" aria-hidden="true"></span>
+      <span id="graphic-oversized-tshirt" class="product-frag" aria-hidden="true"></span>
+      <span id="jeans" class="product-frag" aria-hidden="true"></span>
+      <span id="cargo-jeans" class="product-frag" aria-hidden="true"></span>
+      <span id="relaxed-fit-jeans" class="product-frag" aria-hidden="true"></span>
+      <span id="grey-pants" class="product-frag" aria-hidden="true"></span>
+
+      <span id="klosia-kurta-set" class="product-frag" aria-hidden="true"></span>
+      <span id="nermosa-anarkali-kurta-set" class="product-frag" aria-hidden="true"></span>
+      <span id="pure-cotton-printed-kurta-set" class="product-frag" aria-hidden="true"></span>
+      <span id="rayon-anarkali-kurta" class="product-frag" aria-hidden="true"></span>
+
+      <span id="athco-akron-comfort-shoes" class="product-frag" aria-hidden="true"></span>
+      <span id="athco-drift-comfort-shoes" class="product-frag" aria-hidden="true"></span>
+      <span id="boldfit-running-shoes" class="product-frag" aria-hidden="true"></span>
+      <span id="boldfit-walking-shoes" class="product-frag" aria-hidden="true"></span>
+      <span id="puma-smashic-sneakers" class="product-frag" aria-hidden="true"></span>
+
+      <section class="product-layout product-layout--shared" aria-live="polite">
+        <div class="product-detail-visual">
+          <div class="product-zoom" role="img" aria-label="Selected product image"></div>
+        </div>
+
+        <div class="card product-detail-info">
+          <h1 class="product-title"></h1>
+          <p class="price product-price"></p>
+          <p class="muted product-desc"></p>
+
+          <div class="btn-row product-actions">
+            <a class="btn btn-dark" href="cart.html">Add to cart</a>
+            <a class="btn product-back product-back--men" href="men.html">Back to men</a>
+            <a class="btn product-back product-back--women" href="women.html">Back to women</a>
+            <a class="btn product-back product-back--shoes" href="shoes.html">Back to shoes</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-site">
+      <div class="container footer-wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-logo">Click2Ship</div>
+            <p class="footer-desc">Straightforward shopping for men&apos;s and women&apos;s fashion.</p>
+          </div>
+          <div>
+            <h4 class="footer-heading">Quick links</h4>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="orders.html">Orders</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Shop</h4>
+            <ul class="footer-list">
+              <li><a href="men.html">Men</a></li>
+              <li><a href="women.html">Women</a></li>
+              <li><a href="shoes.html">Shoes</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-list">
+              <li><a href="mailto:support@click2ship.com">support@click2ship.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-social-row">
+          <span class="footer-social-label">Follow us</span>
+          <div class="footer-social">
+            <a href="#" class="footer-social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="footer-social-icon" aria-label="Instagram">in</a>
+          </div>
+        </div>
+        <div class="footer-bottom-bar">
+          <p>© 2026 Click2Ship. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js" defer></script>
+  </body>
+</html>
+
